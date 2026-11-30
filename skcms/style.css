@@ -1,10 +1,11 @@
 @charset "utf-8";
 /* CSS Document */
-body{ font-size:14px; font-family:"微软雅黑"; background:#fff; color:#353535; margin:0;}
+html{ -webkit-text-size-adjust:100%; }
+body{ font-size:14px; font-family:"微软雅黑"; background:#fff; color:#353535; margin:0; overflow-x:hidden;}
 .clear{ clear:both;}
 ul,li,h1,h2,h3,h4,h5,h6,p,dl,dt,dd,img,input,label,form{ list-style-type:none; padding:0; margin:0;}
-img{ border:none;}
-a img{ border:none;}
+img{ border:none; max-width:100%; height:auto;}
+a img{ border:none; max-width:100%; height:auto;}
 *{ padding:0; margin:0;}
 .fl{ float:left;}
 .fr{ float:right;}
@@ -41,7 +42,7 @@ a:hover{color:#2781cc; text-decoration:underline;}
 	transition: 300ms;
 }
 #header{}
-.top{ width:1024px; height:80px; padding-top:16px; margin:0 auto;padding-bottom:10PX;}
+.top{ width:100%; max-width:1024px; height:80px; padding-top:16px; margin:0 auto;padding-bottom:10PX;}
 .logo{ height:80px; float:left;}
 .logo img{ margin-right:30px;}
 .Phone{ height:60px; float:right; padding-top:20px;}
@@ -111,7 +112,7 @@ a:hover{color:#2781cc; text-decoration:underline;}
 
 /*了解400电话内容区*/
 .aboutbox{}
-.nrbox{ width:1024px; margin:0 auto; padding-bottom:15px;}
+.nrbox{ width:100%; max-width:1024px; margin:0 auto; padding-bottom:15px;}
 .tag{ height:27px; border-bottom:1px solid #dbdbdb; padding-bottom:7px;}
 .tag li{height:32px; line-height:26px; padding:0 3px; float:left; color:#353535; font-weight:bold; font-size:16px; cursor:pointer; text-align:center; margin-right:32px;}
 
@@ -154,7 +155,7 @@ a:hover{color:#2781cc; text-decoration:underline;}
 
 /*底部*/
 #bottom{ background:#fff; clear:both; padding-top:30px; margin:0 auto;}
-.bottomC{ width:1024px; margin:0 auto; padding-top:20px; padding-bottom:12px;}
+.bottomC{ width:100%; max-width:1024px; margin:0 auto; padding-top:20px; padding-bottom:12px;}
 .bottomC dl{ height:150px;}
 .bottomC dl:after {
     clear: both;
@@ -448,7 +449,7 @@ opacity:1;
 	right: 10px;
 	top: -3px;
 }
-.newnav ul{ width:1024px; margin:0 auto;}
+.newnav ul{ width:100%; max-width:1024px; margin:0 auto;}
 .newnav ul li a{ display:inline-block; font-size:16px; height:36px; line-height:36px; color:#fff; padding:0 24px;transition: all 0.3s ease-out 0s;}
 .newnav ul li a:hover{ background:#0f68c5;text-decoration:none; color:#fff;}
 .newnav ul .newnavdot{float:right; background:none;}
@@ -668,8 +669,8 @@ wzbh li{ width:379px; display:block;}
 
 
 /**************  特惠靓号推荐代码  ****************/
-img{ border:none;}
-a img{ border:none;}
+img{ border:none; max-width:100%; height:auto;}
+a img{ border:none; max-width:100%; height:auto;}
 *{ padding:0; margin:0;}
 .clear{ clear:both;}
 
@@ -840,8 +841,8 @@ color:#FFFFFF;}
 
 /* ================= 全站页脚（B 版：蓝条 + 白主体） ================= */
 #bottom{ background:#fff; border-top:4px solid #2882cc; padding:0; margin:28px 0 0; }
-.bottomC{ width:1024px; margin:0 auto; padding:0; }
-.yqlink{ width:1024px; margin:0 auto 30px; padding:12px 0 14px 30px; background:#fafbfc;
+.bottomC{ width:100%; max-width:1024px; margin:0 auto; padding:0; }
+.yqlink{ width:100%; max-width:1024px; margin:0 auto 30px; padding:12px 0 14px 30px; background:#fafbfc;
   border:1px solid #e3e8ee;
   text-align:left; font-size:12px; color:#9aa5b1; line-height:24px; box-sizing:border-box; }
 .yqlink + #bottom{ margin-top:0; padding-top:0; }
@@ -870,3 +871,128 @@ color:#FFFFFF;}
   text-align:center; font-size:12px; color:#939ca6; line-height:24px; }
 .fd a{ color:#939ca6; text-decoration:none; }
 .fd a:hover{ color:#2882cc; }
+
+/* ================= 响应式适配 ================= */
+@media (max-width:1024px){
+  .top_hy_c, .nrbox, .bottomC, .title400box, .ecmali{ width:100%; max-width:1024px; box-sizing:border-box; }
+  .appText{ width:100%; box-sizing:border-box; }
+  .newnav{ width:100%; box-sizing:border-box; overflow-x:auto; -webkit-overflow-scrolling:touch; scrollbar-width:none; }
+  .newnav::-webkit-scrollbar{ display:none; }
+  .newnav ul{ display:flex; flex-wrap:nowrap; white-space:nowrap; }
+  .newnav ul li{ float:none; flex:0 0 auto; }
+  .newnav ul .newnavdot{ float:none; margin-left:auto; }
+  .bannerPic img{ width:100%; }
+}
+@media (max-width:768px){
+  .top{ height:auto; padding:12px 10px 8px; box-sizing:border-box; }
+  .logo{ float:none; width:100%; height:auto; box-sizing:border-box; display:flex; flex-wrap:wrap; justify-content:center; align-items:center; }
+  .logo img{ height:52px; width:auto; margin:0 6px; vertical-align:middle; }
+  .Phone{ display:none; }
+  .top_hy_c{ padding:0 10px; font-size:12px; }
+  .nrbox{ padding:0 10px 12px; }
+  .bottomC{ padding:0 10px 12px; }
+  .newnav ul li a{ font-size:14px; padding:0 12px; }
+  .bottomC dl{ flex-wrap:wrap; justify-content:flex-start; }
+  .bottomC dl dt, .bottomC dl dd{ flex:0 0 50%; min-width:0; margin-bottom:16px; }
+  .bottomC dl dd:has(img){ flex:0 0 50%; }
+  .bottomC dl dd.Bservice{ flex:0 0 100%; }
+  .yqlink{ padding-left:12px; padding-right:12px; text-align:left; line-height:26px; }
+  .fd{ font-size:11px; line-height:22px; padding:14px 12px 18px; }
+  #banner{ margin-bottom:10px; }
+}
+/* ===== 内页 768 以下适配（二阶段） ===== */
+@media (max-width:768px){
+  #left{ width:100% !important; float:none; margin:0 0 14px; }
+  #right, #right_hy{ width:100% !important; float:none; margin-top:0; }
+  .leftbox, .l_qa{ width:100% !important; }
+  .news_title{ font-size:18px; line-height:30px; }
+  .news_list li{ height:auto; line-height:1.6; padding:10px 0; }
+  .news_list li .news_a{ width:100% !important; float:none; }
+  .news_list li span.time{ float:none; display:block; margin-top:3px; }
+  /* 关于我们 */
+  .aboutbox .tag li{ width:33.33%; font-size:15px; }
+  .a_t, .a_i{ width:100% !important; float:none !important; }
+  .a_i{ text-align:center !important; margin-top:10px; }
+  .a_i img{ max-width:100%; height:auto; }
+  .fazhan{ clear:both; }
+  .fazhanPic, .fazhantext{ width:100% !important; float:none !important; }
+  .fazhanPic{ text-align:center !important; margin:0 0 10px; }
+  .fazhanPic img{ max-width:110px; height:auto; }
+  .fazhantext{ padding:0; text-align:left !important; }
+  .fazhantext img{ max-width:100%; height:auto; }
+  .sjian p{ width:auto !important; font-size:14px !important; line-height:24px !important; color:#333 !important; }
+  .sjian h3{ font-size:15px; }
+  .fazhantext h4{ font-size:16px; line-height:26px; }
+  .fazhantext p{ font-size:14px; line-height:24px; }
+  .nrbox h2, .nrbox h3{ max-width:100%; }
+}
+/* ===== 内页 768 以下适配（三阶段：about / 左栏细节） ===== */
+@media (max-width:768px){
+  .aboutbox .tag{ display:flex; height:auto; align-items:center; }
+  .aboutbox .tag li{ flex:1 1 0; min-width:0; width:auto !important; box-sizing:border-box; text-align:center; font-size:14px; }
+  .a_t{ width:100% !important; }
+  .a_text{ padding-bottom:16px; margin-bottom:16px; }
+  .liucheng{ width:100% !important; height:auto !important; background:none !important; }
+  .liucheng h4{ height:auto; font-size:16px; text-indent:0; line-height:44px; padding-left:12px; }
+  .liucheng ul li{ height:auto; line-height:44px; padding-left:14px; border-bottom:1px solid #eee; }
+  .liucheng ul li i{ left:auto !important; right:14px; top:16px; }
+  .leftbox, .l_qa{ width:100% !important; }
+  .line{ background:none !important; }
+  .line .sjian{ width:100% !important; }
+  .sjian{ display:flex; align-items:flex-start; gap:8px; margin-bottom:10px; }
+  .sjian h3{ width:56px !important; flex:0 0 56px; float:none !important; font-size:14px; }
+  .sjian span, .sjian .yuan1{ display:none !important; }
+  .sjian p{ float:none !important; width:auto !important; flex:1 1 0; min-width:0; margin:0; }
+  .fazhantext p img{ width:100%; height:auto; }
+}
+/* ===== 全站通用 768 适配（四阶段） ===== */
+@media (max-width:768px){
+  .liantongpic{ width:100% !important; float:none; position:relative; overflow:hidden; }
+  .liantongpic img{ width:auto; max-width:100%; max-height:190px; height:auto; display:block; margin:0 auto; }
+  .mpxsg{ display:none !important; }
+  .taocannr.hoamaqh{ width:100% !important; float:none; height:auto !important; }
+  .newhaomatitle{ width:100% !important; }
+  .newhaomatitle li{ width:25% !important; box-sizing:border-box; font-size:13px; }
+  .taocannr .newhaomalist{ width:100% !important; height:auto !important; max-height:320px; overflow-y:auto; -webkit-overflow-scrolling:touch; }
+  .taocannr .newhaomalist ul{ position:relative !important; left:0 !important; height:auto !important; }
+  .newhaomalist ul li{ width:50% !important; box-sizing:border-box; }
+  .taocannr{ width:100% !important; box-sizing:border-box; }
+  .taocannr p img{ max-width:100%; height:auto; }
+  .taocanbox1 h2{ font-size:17px; }
+  .appsx{ height:auto !important; }
+  .appsx_pic{ width:100% !important; box-sizing:border-box; padding:0 8px; }
+  .appsx_pic img{ max-width:100%; height:auto; }
+  .fuwu ul li{ width:100% !important; float:none; box-sizing:border-box; }
+  .fuwu ul li p{ max-width:100%; }
+  .taocanbox h2 span{ font-size:20px; }
+  iframe{ max-width:100% !important; }
+  .haomainput, .hmipt{ width:100% !important; box-sizing:border-box; }
+}
+/* ===== 客户集锦 / 服务列表 768 适配（五阶段） ===== */
+@media (max-width:768px){
+  .tag_list{ width:100% !important; }
+  .zmke{ width:100% !important; }
+  .z_kehu{ width:100% !important; }
+  .z_hide{ width:100% !important; overflow:visible !important; }
+  .z_btn_l, .z_btn_r{ display:none !important; }
+  .z_hide ul li{ width:100% !important; float:none !important; box-sizing:border-box; padding:12px 0; border-bottom:1px solid #eee; }
+  .kehu_logo{ width:100% !important; float:none !important; text-align:center; }
+  .kehu_logo img{ max-width:130px; height:auto; margin:0 auto 8px; }
+  .kehu_text{ width:100% !important; float:none !important; }
+  .kehu_text p{ max-width:100%; }
+  .fuwu{ width:100% !important; }
+  .fuwu ul li{ width:100% !important; float:none; text-align:center; padding:16px 0; box-sizing:border-box; }
+  .fuwuPic{ float:none !important; margin:0 auto !important; }
+  .fuwuPic img{ max-width:100%; height:auto; }
+  .fuwu ul li p{ width:auto !important; max-width:100%; text-align:left; }
+  .taocannr p img{ width:100% !important; height:auto; }
+  .kehu_list li{ width:50% !important; }
+}
+/* ===== 客户集锦 768 适配（补充） ===== */
+@media (max-width:768px){
+  .z_hide ul{ width:100% !important; left:0 !important; position:static !important; }
+  .z_hide ul li{ height:auto !important; margin:0 !important; }
+  .z_hide ul li .kehu_logo{ height:auto !important; width:100% !important; float:none !important; padding:0 !important; background:none !important; }
+  .z_hide ul li .kehu_text{ width:100% !important; float:none !important; margin:0 !important; padding-top:0 !important; }
+  .z_hide ul li .kehu_text p{ color:#555; line-height:24px; }
+}

@@ -961,3 +961,90 @@ body{ background:#fff;}
 .f_n_title .f_arrow .f_next{ background-position:-23px 0; margin-left:6px; }
 .f_n_title .f_arrow .f_prev:hover{ background-position:0 -33px; }
 .f_n_title .f_arrow .f_next:hover{ background-position:-23px -33px; }
+
+/* ================= 首页响应式 ================= */
+@media (max-width:1024px){
+  .home, .banner, .taocanbox, .kehu_list, .hmipt{ width:100%; box-sizing:border-box; }
+  .banner{ height:auto; }
+  .bannerbox{ height:auto; background-size:cover; }
+  .piclist{ height:auto; }
+  .bannernav{ position:static; width:100%; height:auto; background:#0b5fa8;
+    padding:12px 0 10px; }
+  .bannernav ul{ width:100% !important; display:flex !important; flex-wrap:wrap !important; justify-content:center; }
+  .bannernav ul li{ flex:0 0 25% !important; max-width:25% !important; width:25% !important; box-sizing:border-box; float:none !important; height:auto !important; padding:6px 0 !important; font-size:14px; text-align:center; }
+  .bannernav .bannernavpic{ height:38px; margin-bottom:6px; }
+  .bannernav .bannernavpic img{ max-height:38px; width:auto; }
+  .gaizhu, .bnavh{ display:none; }
+  .bannertext{ position:static; padding:26px 14px 0; text-shadow:none; }
+  .bannertext h2{ font-size:34px; }
+  .bannertext p{ font-size:15px; line-height:26px; }
+  .bannerpic{ position:static; right:auto; width:100%; text-align:center; padding-top:12px; }
+  .bannerpic img{ max-width:100%; }
+  .home_Phone{ height:auto; margin-bottom:18px; }
+  .p_l{ position:static; width:100%; height:auto; padding:0 0 0 84px; box-sizing:border-box;
+    background-size:64px auto; }
+  .p_r{ position:static; width:100%; margin:16px 0 0; padding:0; height:auto; }
+  .haomainput{ width:100%; box-sizing:border-box; display:flex; align-items:center; }
+  .haomainput input{ flex:1 1 0; width:auto; min-width:0; }
+  .inquiry_but{ float:none; margin-top:10px; }
+  .chongzhi{ float:none; margin:8px 0 0; padding-left:22px; }
+  .function, .news{ width:100%; float:none; clear:both; overflow:hidden; height:auto !important; }
+  .news{ margin-top:20px; }
+  .news_list_box li, .news_list_box li a{ width:auto; }
+  .f_n_title .f_arrow{ display:none; }
+  .logo{ width:100%; display:flex; flex-wrap:wrap; justify-content:center; align-items:center; }
+  .logo img{ height:46px; width:auto; margin:0 5px 4px 0; }
+  .f_hide{ width:100% !important; }
+  .kehu_list{ height:auto; padding:10px 0; }
+  .kehu_list li{ width:33.33%; }
+  .hhaoma{ height:auto; padding:22px 12px; background-size:cover; }
+  .taocanbox{ padding:0 12px; }
+  .taocannr, .taocannr .newhaomatitle, .taocannr .newhaomalist{ width:100%; box-sizing:border-box; }
+  .taocannr .newhaomatitle li{ width:25%; }
+  .appsx{ height:auto; }
+  .appsx .appsx_pic{ width:100%; box-sizing:border-box; padding:0 10px; }
+}
+/* ===== 首页 768 以下二阶段细化 ===== */
+@media (max-width:768px){
+  .hmtj{ overflow:visible; }
+  .hmtj .zbtp{ width:100%; float:none; text-align:center; margin-bottom:12px; }
+  .hmtj .zbtp img{ max-width:100%; height:auto; }
+  .hmtj .hmid{ width:100%; float:none; box-sizing:border-box; }
+  .xixi1, .xixi2, .xixi3{ width:100%; }
+  .tab1, .tab2, .tab3{ width:33.33%; font-size:14px; }
+  #TabTab03Con1, #TabTab03Con2, #TabTab03Con3{ width:100%; height:auto; box-sizing:border-box; padding:14px 4px; }
+  .xchm ul{ display:grid !important; grid-template-columns:1fr 1fr; gap:10px; }
+  .xchm li{ width:auto !important; float:none; box-sizing:border-box; padding:12px 6px; margin:0; background:none; border:1px solid #eee; border-radius:6px; }
+  .xchm h4{ font-size:17px; white-space:nowrap; letter-spacing:0; }
+  .hmtj .new{ width:100%; height:auto; float:none; margin-top:16px; }
+  .khlbx{ max-height:300px; overflow-y:auto; -webkit-overflow-scrolling:touch; }
+  .cztc{ overflow:visible; }
+  .cztc .qtp{ width:100%; float:none; text-align:center; margin-bottom:10px; }
+  .cztc .qtp img{ max-width:150px; height:auto; }
+  .cztc .tcjg{ width:100%; float:none; margin:0; box-sizing:border-box; }
+  .cztc .tcjg h1{ font-size:18px; line-height:28px; margin-bottom:12px; }
+  .cztc .tcjg p{ max-width:100%; overflow:hidden; }
+  .cztc .tcjg p img{ width:100% !important; max-width:100%; height:auto; }
+  .cztc .tcjg span{ font-size:14px; line-height:26px; }
+  .cztc .an a{ padding:0 10px 10px 0; }
+  .cztc .an a img{ max-width:100%; }
+  .liantongxh{ overflow:visible; }
+  .liantongpic{ width:100% !important; float:none; position:relative; }
+  .liantongpic{ overflow:hidden; }
+  .liantongpic img{ width:auto; max-width:100%; height:auto; max-height:190px; display:block; margin:0 auto; }
+  .mpxsg{ display:none; }
+  .taocannr.hoamaqh{ width:100% !important; float:none; height:auto; }
+  .newhaomatitle li{ width:25% !important; box-sizing:border-box; font-size:13px; }
+  .taocannr .newhaomalist{ width:100% !important; height:auto !important; max-height:300px; overflow-y:auto; -webkit-overflow-scrolling:touch; }
+  .taocannr .newhaomalist ul{ position:relative !important; left:0 !important; height:auto !important; }
+  .newhaomalist ul li{ width:50% !important; box-sizing:border-box; }
+  .hoamaqh{ height:auto; }
+  .f_hide{ height:auto !important; overflow:visible !important; }
+  .f_hide ul{ height:auto !important; display:flex; flex-wrap:wrap; left:0 !important; width:100% !important; }
+  .f_hide ul li{ flex:0 0 25%; max-width:25%; min-width:0; margin:0 !important; box-sizing:border-box; padding:10px 0 !important; width:25% !important; overflow:hidden; }
+  .f_hide ul li img{ max-width:68px !important; height:auto !important; }
+  .f_hide ul li p{ font-size:13px; line-height:20px; }
+  .f_hide ul li:nth-child(n+16){ display:none !important; }
+  .kehu_list li{ width:33.33% !important; }
+  .home_Phone .p_r{ text-align:center; }
+}
