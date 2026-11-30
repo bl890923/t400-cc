@@ -1,0 +1,79 @@
+
+/* ---- 原 number.html 内联样式 ---- */
+.xhjq_list{ padding-top:10px;}
+.xhjq_list li{ margin-bottom:12px;}
+.xhjq_list li h6{ font-weight:bold; color:#222; font-weight:100; font-size:12px; line-height:22px; background:url(/skcms/images/shuzi.gif) no-repeat; padding-left:22px;}
+.xhjq_list li p{ color:#666;padding-left:22px; font-size:12px; line-height:18px;}
+.xhjq_list .xhjq01 h6{ background-position:0 3px;}
+.xhjq_list .xhjq02 h6{ background-position:0 -48px;}
+.xhjq_list .xhjq03 h6{ background-position:0 -97px;}
+.xhjq_list .xhjq04 h6{ background-position:0 -147px;}
+.hm_l_t{ font-size:14px; color:#294ea2; line-height:30px;}
+.hm_l_two{ background:#317ee7; color:#fff; text-indent:14px;}
+
+.hmlxfx{ padding-top:16px; border:1px solid #dcdcdc; overflow:hidden; border-top:none; padding-bottom:16px;}
+.hmlxfx p{ line-height:26px;}
+.hmlxfx .jinrun{ margin-bottom:10px; font-size:12px; color:#666;}
+.jrlxfs{ padding-left:70px; color:#0358a0; font-size:18px; margin-bottom:4px; font-family:"微软雅黑"}
+.jrqq{ padding-left:70px;}
+.jrjpfw{ margin-bottom:12px; margin-bottom:20px;}
+.hm_r_title{ font-size:16px; padding-bottom:10px;}
+.hmlxfx ul li{ width:50%; float:left; text-align:center;}
+
+.hmxstj,.hmcxjg{ background:#fff; border:1px solid #d4d4d4;}
+.hmcxjg{ border-top:none; overflow:hidden;}
+.hmxstj ul li{ height:32px; line-height:32px;}
+.hmxstj ul li a{ color:#2f78dc; font-size:12px; text-decoration:none; margin-right:22px;padding:2px 3px; font-family:"微软雅黑" }
+.hmxstj ul li .haomatwo{ background:#3584d5; color:#fff; padding:2px 3px;}
+.hmxstj ul li span{ width:50px; display:inline-block; font-size:13px; text-align:right;}
+.zdyhm{ padding:16px; background:#f8f8f8; border-bottom:1px solid #e4e4e4;}
+.zdyhm input{ width:25px; height:23px; background:#fff; border:1px solid #aaa; text-align:center; line-height:23px; }
+.zdyhm span{color:#999;margin:0 3px;}
+.hmxstj ul{ padding:10px;}
+.hmcxjg ul li{ width:190.5px; float:left; height:53px; padding:20px 0 10px 0; border-top:1px solid #e7e7e7; text-align:center;}
+.hmcxjg ul li h4{ font-size:20px; line-height:36px; font-family:Arial, Helvetica, sans-serif;}
+.hmcxjg ul li .hmcz span{ cursor:pointer;}
+.hmcz{ height:0; overflow:hidden;}
+
+.zdyhm .search_btn{ width:55px; height:30px; background:url(/skcms/images/images2014/hmss.gif) no-repeat; color:#fff; border:none;font-family:"微软雅黑"}
+.zdyhm .hmcz_btn{width:51px; height:26px;background:url(/skcms/images/hmczbg.gif) no-repeat; color:444; border:none;}
+
+.xsg_title{ height:40px; background:url(/skcms/images/images2014/djstitlebg.gif) repeat-x;}
+.xsg_title h4{ width:191px; padding-left:53px; height:40px; color:#fff; line-height:40px; background:url(/skcms/images/images2014/xsgtitle.gif) no-repeat; float:left; font-size:16px; font-weight:100;}
+.hmdjs{ width:300px; height:32px; padding-top:8px; float:left;}
+.xsgbg{ width:26px; height:24px; text-align:center; line-height:24px; color:#fff; background:url(/skcms/images/images2014/djsbg.gif) no-repeat; display:inline-block; font-family:"impact"; font-size:20px;}
+.xsgbg_d{ width:14px; height:24px; background:url(/skcms/images/images2014/djsbg.gif) no-repeat -26px 0px;}
+.djstext{ float:left; height:24px; line-height:24px; font-size:14px; margin-right:10px; margin-left:10px;}
+.hmdjs div{ float:left;}
+.xsg_fanye{ float:right;}
+.xsghaoma{ border:1px solid #dddddd;background:url(/skcms/images/images2014/hmbg.gif) repeat-x; }
+.xsg_fanye ul li{ width:30px; height:40px; line-height:39px; text-align:center; float:left; border-left:1px solid #d8d8d8;}
+.xsg_fanye ul .xsg_fanye_h{ background:url(/skcms/images/images2014/xsgtitleh.gif) no-repeat 0 1px; color:#fff; font-weight:bold; border-left:none;}
+.xsghaoma li{ width:195px; padding-bottom:12px; text-align:center; float:left;}
+.xsghaoma li h4{ font-size:20px; font-weight:100; padding-top:26px; padding-bottom:16px; background:url(/skcms/images/images2014/haomaline.gif) no-repeat 28px 60px;}
+.xsghaoma li .jg{ margin-bottom:20px;background:url(/skcms/images/images2014/jg2014.gif) no-repeat 18px 2px; font-size:13px;color:#8b8b8b;}
+.xsghaoma li .jg b{ color:#ff6b30;}
+.xsghaoma li .jg i{ font-style: normal;}
+.xh_jq{ margin-bottom:14px;}
+.btn_l{ background:url(/skcms/images/bnt_lbg.png) no-repeat; left:60px; }
+.btn_r{ background:url(/skcms/images/btn_rbg.png) no-repeat; right:60px;}
+.anniu{ display:none;}
+
+/* ===== 付款方式（公对公转账）卡片 ===== */
+.paycard{ border:1px solid #e4eaf1; border-radius:6px; background:#fff; overflow:hidden;
+  box-shadow:0 2px 12px rgba(40,130,204,.07); }
+.paycard_hd{ padding:18px 26px 16px; color:#fff;
+  background:linear-gradient(135deg,#2f8fd8 0%,#1d6cb6 100%); }
+.paycard_hd h4{ font-size:19px; font-weight:normal; letter-spacing:2px; color:#fff; }
+.paycard_hd p{ margin-top:7px; font-size:12px; color:rgba(255,255,255,.85); }
+.paycard_list{ padding:4px 26px 6px; }
+.paycard_list li{ display:flex; align-items:center; padding:15px 0; border-bottom:1px dashed #e8edf2; }
+.paycard_list li:last-child{ border-bottom:none; }
+.paycard_list span{ flex:0 0 92px; width:92px; font-size:13px; color:#8b95a1; }
+.paycard_list em{ font-style:normal; font-size:15px; color:#26313c; }
+.paycard_list em.mono{ font-family:Consolas,"Courier New",monospace; font-size:17px;
+  color:#1a6fb3; letter-spacing:1.5px; }
+.paycard_ft{ padding:13px 26px 16px; border-top:1px solid #eff3f7; background:#f7fafc;
+  font-size:12px; color:#8b95a1; line-height:24px; }
+.paycard_ft a{ color:#2882cc; text-decoration:none; }
+.paycard_ft a:hover{ text-decoration:underline; }

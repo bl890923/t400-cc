@@ -1,0 +1,198 @@
+
+/* ---- 原 morepay.html 内联样式 ---- */
+body{ background:#fff;}
+.bntlist{ position:absolute;}
+.piclist .picbg2{ background:#68ad04;}
+.jihao{ position:absolute; z-index:10; bottom:20px; display:none;}
+.jihao li{ width:32px; height:8px; background:#fff; margin-right:6px; float:left; opacity:0.8;}
+.jihao .wubo{ background:#000;}
+
+#bannerlb{ height:220px;margin-bottom:26px;position:relative; overflow:hidden; }
+#bannerlb .piclist{ width:100%;}
+#bannerlb .piclist li{ text-align:center;}
+.piclist .picbg1{ background:#d3f1ff;}
+.btn{ width:36px; height:76px; position:absolute; top:60px;}
+.btn_l{ background:url(/skcms/images/bnt_lbg.png) no-repeat; left:60px; }
+.btn_r{ background:url(/skcms/images/btn_rbg.png) no-repeat; right:60px;}
+.anniu{ display:none;}
+
+.appsx{ width:100%; height:88px; background:#056abc;}
+.appsx .appsx_pic{ width:980px; margin:0 auto; position:relative;}
+.appsx_pic .gbpng{ position:absolute; right:10px; top:0px; cursor:pointer;}
+.appsx_pic .gbpng:hover{ opacity:0.6;}
+
+
+/**/
+.taocanbox1{ margin-bottom:26px;}
+.taocanbox{ width:1024px; margin:0 auto;}
+.taocanbox h2{ color:#1d78d4; font-size:20px; color:#222222; margin-bottom:6px; font-weight:bold;}
+.taocanbox h2 span{ color:#999;}
+.taocannr{ width:854px;}
+.taocannr p{ line-height:24px;}
+.taocannr .newhaomatitle{ width:854px; background:#fbfcfe; border-bottom:1px solid #d3d3d5;border-top:2px solid #d76528;}
+.taocannr .newhaomatitle li{ width:213px; height:34px; line-height:34px; font-size:14px;text-align:center; float:left;}
+.hoamaqh{ position:relative; height:206px; border-right:1px solid #d6d6d6; border-bottom:1px solid #d6d6d6;}
+.taocannr .newhaomatitle .nhmhover{color:#d76528; font-weight:bold;}
+.taocannr .newhaomalist{ height:165px;  background:#fff;border-top:none;}
+.taocannr .newhaomalist ul{ height:165px; position:absolute; left:0; display:none; background:url(/skcms/images/images2014/hmbg.gif) repeat-x;}
+.taocannr .newhaomalist ul li{ width:212px; padding-bottom:26px; text-align:center; float:left; border-right:1px solid #d9d8d8;}
+
+.taocannr .newhaomalist ul li h4{ height:33px; padding-top:32px;transition: all 0.2s ease-out 0s; width:200px; margin:0 auto; font-size:22px; border-bottom:1px dotted #dcdcdc; line-height:30px;}
+
+.taocannr .newhaomalist ul li .jg b{ color:#fb520f; font-size:16px;background:url(/skcms/images/newtaocan/rmb.gif) no-repeat 0 2px; padding-left:20px;}
+.newhaomalist ul li i{Font-style:normal;}
+.taocannr .newhaomalist ul li .jg{ padding-top:8px; margin-bottom:18px;}
+.taocannr .newhaomalist ul li .jg span{ color:#fb520f; font-size:14px; color:#8b8b8b;}
+.zxanniu img{ cursor:pointer;}
+.tcb{ line-height:24px;}
+.tdst2 td{line-height:24px; font-size:14px;border-bottom:1px solid #e0e0e0;border-right:1px solid #e0e0e0; padding:12px 8px 12px 20px; color:#444;}
+.tcb td b{ font-weight:100;}
+.tdst2{border-left:1px solid #d9d1b6;}
+.tdst td{border-top:1px solid #C1C1C1;border-right:1px solid #C1C1C1;}
+.wtlist{ margin-bottom:30px; padding-left:30px;}
+.wtlist a{ font-size:13px;}
+.wtlist p{ background:url(/skcms/images/newtaocan/dot.gif) no-repeat 4px 12px; padding-left:26px; line-height:30px;}
+.banlilist{ background:url(/skcms/images/images2014/kaitongbj.gif) no-repeat 29px 8px;}
+.banlilist p{ background:none !important; line-height:32px; color:#317ee7; }
+.banlilist p a{color:#3c85d6 !important;}
+
+.gapplist{ padding-top:16px; height:550px; position:relative;}
+.gapplist ul li{width:200px; height:126px; color:#fff; float:left; margin-right:7px; margin-bottom:6px; position:relative; overflow:hidden;}
+.gapplist ul li .boxgn{ position:absolute; top:0; left:0;}
+.gapplist ul li .ngnimg{width:200px; height:66px; text-align:center; padding-top:30px;}
+.gapplist ul li p{ padding-left:16px;}
+.gapplist ul li:hover{-webkit-transform:rotate(10deg)}
+
+.banlilist .zxkf2014{ line-height:22px;}
+.zxkf2014{ height:50px;}
+.zxkf2014 a{ width:85px; height:22px; float:left; display:inline-block; margin-top:4px; background:url(/skcms/images/images2014/zxkf0214x.gif) no-repeat;}
+.zxkf2014 span{width:85px; height:22px; display:inline-block; margin-top:4px; float:left; margin-left:6px; color:#3C85D6;}
+.gapplist ul .gn01{background:url(/skcms/images/newtaocan/gnbg1.gif) no-repeat;}
+.gapplist ul .gn02{background:url(/skcms/images/newtaocan/gnbg2.gif) no-repeat;}
+.gapplist ul .gn03{background:url(/skcms/images/newtaocan/gnbg3.gif) no-repeat;}
+.gapplist ul .gn04{background:url(/skcms/images/newtaocan/gnbg4.gif) no-repeat;}
+.gapplist ul .gn05{background:url(/skcms/images/newtaocan/gnbg5.gif) no-repeat;}
+.gapplist ul .gn06{background:url(/skcms/images/newtaocan/gnbg6.gif) no-repeat;}
+.gapplist ul .gn07{background:url(/skcms/images/newtaocan/gnbg7.gif) no-repeat;}
+.gapplist ul .gn08{background:url(/skcms/images/newtaocan/gnbg8.gif) no-repeat;}
+.gapplist ul .gn09{background:url(/skcms/images/newtaocan/gnbg9.gif) no-repeat;}
+.gapplist ul .gn10{background:url(/skcms/images/newtaocan/gnbg10.gif) no-repeat;}
+.gapplist ul .gn11{background:url(/skcms/images/newtaocan/gnbg11.gif) no-repeat;}
+.gapplist ul .gn12{background:url(/skcms/images/newtaocan/gnbg12.gif) no-repeat;}
+.gapplist ul .gn13{background:url(/skcms/images/newtaocan/gnbg13.gif) no-repeat;}
+.gapplist ul .gn14{background:url(/skcms/images/newtaocan/gnbg14.gif) no-repeat;}
+.gapplist ul .gn15{background:url(/skcms/images/newtaocan/gnbg15.gif) no-repeat;}
+.gapplist ul .gn16{background:url(/skcms/images/newtaocan/gnbg16.gif) no-repeat;}
+
+.gnjg{ position:absolute; bottom:-30px; left:16px; font-size:12px; color:#ffea00; font-weight:bold; text-shadow:0 1px 0 rgba(0,0,0,0.2);}
+.gnjg span{text-decoration:line-through; margin-left:10px; color:#fff; font-weight:100;}
+
+.fuwu{ overflow:hidden;}
+.fuwu li{ width:280px; float:left; margin-right:40px; margin-left:20px;}
+.fuwu li .fuwuPic{ text-align:center;}
+.fuwu li b{ text-align:center; display:block; font-size:16px; color:#444; font-weight:100; margin-bottom:10px;}
+.fuwu li p{ color:#666666; line-height:22px;}
+.tjtc{ width:853px; height:317px; border-top:1px solid #6cb247; border-bottom:1px solid #cccccc;border-right:1px solid #cccccc;}
+.smlist{ background:url(/skcms/images/images2014/sm0214.gif) no-repeat 0 4px; margin-top:10px;}
+.smlist li{ line-height:30px; padding-left:30px;}
+.tianjiantc td{ padding-left:26px;}
+.tjbg td{ border-bottom:1px solid #dadada;}
+
+/* ---- 原 morepay.html 内联样式 ---- */
+body{ background:#fff;}
+.bntlist{ position:absolute;}
+.piclist .picbg2{ background:#68ad04;}
+.jihao{ position:absolute; z-index:10; bottom:20px; display:none;}
+.jihao li{ width:32px; height:8px; background:#fff; margin-right:6px; float:left; opacity:0.8;}
+.jihao .wubo{ background:#000;}
+
+#bannerlb{ height:220px;margin-bottom:26px;position:relative; overflow:hidden; }
+#bannerlb .piclist{ width:100%;}
+#bannerlb .piclist li{ text-align:center;}
+.piclist .picbg1{ background:#d3f1ff;}
+.btn{ width:36px; height:76px; position:absolute; top:60px;}
+.btn_l{ background:url(/skcms/images/bnt_lbg.png) no-repeat; left:60px; }
+.btn_r{ background:url(/skcms/images/btn_rbg.png) no-repeat; right:60px;}
+.anniu{ display:none;}
+
+.appsx{ width:100%; height:88px; background:#056abc;}
+.appsx .appsx_pic{ width:980px; margin:0 auto; position:relative;}
+.appsx_pic .gbpng{ position:absolute; right:10px; top:0px; cursor:pointer;}
+.appsx_pic .gbpng:hover{ opacity:0.6;}
+
+
+/**/
+.taocanbox1{ margin-bottom:26px;}
+.taocanbox{ width:1024px; margin:0 auto;}
+.taocanbox h2{ color:#1d78d4; font-size:20px; color:#222222; margin-bottom:6px; font-weight:bold;}
+.taocanbox h2 span{ color:#999;}
+.taocannr{ width:854px;}
+.taocannr p{ line-height:24px;}
+.taocannr .newhaomatitle{ width:854px; background:#fbfcfe; border-bottom:1px solid #d3d3d5;border-top:2px solid #d76528;}
+.taocannr .newhaomatitle li{ width:213px; height:34px; line-height:34px; font-size:14px;text-align:center; float:left;}
+.hoamaqh{ position:relative; height:206px; border-right:1px solid #d6d6d6; border-bottom:1px solid #d6d6d6;}
+.taocannr .newhaomatitle .nhmhover{color:#d76528; font-weight:bold;}
+.taocannr .newhaomalist{ height:165px;  background:#fff;border-top:none;}
+.taocannr .newhaomalist ul{ height:165px; position:absolute; left:0; display:none; background:url(/skcms/images/images2014/hmbg.gif) repeat-x;}
+.taocannr .newhaomalist ul li{ width:212px; padding-bottom:26px; text-align:center; float:left; border-right:1px solid #d9d8d8;}
+
+.taocannr .newhaomalist ul li h4{ height:33px; padding-top:32px;transition: all 0.2s ease-out 0s; width:200px; margin:0 auto; font-size:22px; border-bottom:1px dotted #dcdcdc; line-height:30px;}
+
+.taocannr .newhaomalist ul li .jg b{ color:#fb520f; font-size:16px;background:url(/skcms/images/newtaocan/rmb.gif) no-repeat 0 2px; padding-left:20px;}
+.newhaomalist ul li i{Font-style:normal;}
+.taocannr .newhaomalist ul li .jg{ padding-top:8px; margin-bottom:18px;}
+.taocannr .newhaomalist ul li .jg span{ color:#fb520f; font-size:14px; color:#8b8b8b;}
+.zxanniu img{ cursor:pointer;}
+.tcb{ line-height:24px;}
+.tdst2 td{line-height:24px; font-size:14px;border-bottom:1px solid #e0e0e0;border-right:1px solid #e0e0e0; padding:12px 8px 12px 20px; color:#444;}
+.tcb td b{ font-weight:100;}
+.tdst2{border-left:1px solid #d9d1b6;}
+.tdst td{border-top:1px solid #C1C1C1;border-right:1px solid #C1C1C1;}
+.wtlist{ margin-bottom:30px; padding-left:30px;}
+.wtlist a{ font-size:13px;}
+.wtlist p{ background:url(/skcms/images/newtaocan/dot.gif) no-repeat 4px 12px; padding-left:26px; line-height:30px;}
+.banlilist{ background:url(/skcms/images/images2014/kaitongbj.gif) no-repeat 29px 8px;}
+.banlilist p{ background:none !important; line-height:32px; color:#317ee7; }
+.banlilist p a{color:#3c85d6 !important;}
+
+.gapplist{ padding-top:16px; height:550px; position:relative;}
+.gapplist ul li{width:200px; height:126px; color:#fff; float:left; margin-right:7px; margin-bottom:6px; position:relative; overflow:hidden;}
+.gapplist ul li .boxgn{ position:absolute; top:0; left:0;}
+.gapplist ul li .ngnimg{width:200px; height:66px; text-align:center; padding-top:30px;}
+.gapplist ul li p{ padding-left:16px;}
+.gapplist ul li:hover{-webkit-transform:rotate(10deg)}
+
+.banlilist .zxkf2014{ line-height:22px;}
+.zxkf2014{ height:50px;}
+.zxkf2014 a{ width:85px; height:22px; float:left; display:inline-block; margin-top:4px; background:url(/skcms/images/images2014/zxkf0214x.gif) no-repeat;}
+.zxkf2014 span{width:85px; height:22px; display:inline-block; margin-top:4px; float:left; margin-left:6px; color:#3C85D6;}
+.gapplist ul .gn01{background:url(/skcms/images/newtaocan/gnbg1.gif) no-repeat;}
+.gapplist ul .gn02{background:url(/skcms/images/newtaocan/gnbg2.gif) no-repeat;}
+.gapplist ul .gn03{background:url(/skcms/images/newtaocan/gnbg3.gif) no-repeat;}
+.gapplist ul .gn04{background:url(/skcms/images/newtaocan/gnbg4.gif) no-repeat;}
+.gapplist ul .gn05{background:url(/skcms/images/newtaocan/gnbg5.gif) no-repeat;}
+.gapplist ul .gn06{background:url(/skcms/images/newtaocan/gnbg6.gif) no-repeat;}
+.gapplist ul .gn07{background:url(/skcms/images/newtaocan/gnbg7.gif) no-repeat;}
+.gapplist ul .gn08{background:url(/skcms/images/newtaocan/gnbg8.gif) no-repeat;}
+.gapplist ul .gn09{background:url(/skcms/images/newtaocan/gnbg9.gif) no-repeat;}
+.gapplist ul .gn10{background:url(/skcms/images/newtaocan/gnbg10.gif) no-repeat;}
+.gapplist ul .gn11{background:url(/skcms/images/newtaocan/gnbg11.gif) no-repeat;}
+.gapplist ul .gn12{background:url(/skcms/images/newtaocan/gnbg12.gif) no-repeat;}
+.gapplist ul .gn13{background:url(/skcms/images/newtaocan/gnbg13.gif) no-repeat;}
+.gapplist ul .gn14{background:url(/skcms/images/newtaocan/gnbg14.gif) no-repeat;}
+.gapplist ul .gn15{background:url(/skcms/images/newtaocan/gnbg15.gif) no-repeat;}
+.gapplist ul .gn16{background:url(/skcms/images/newtaocan/gnbg16.gif) no-repeat;}
+
+.gnjg{ position:absolute; bottom:-30px; left:16px; font-size:12px; color:#ffea00; font-weight:bold; text-shadow:0 1px 0 rgba(0,0,0,0.2);}
+.gnjg span{text-decoration:line-through; margin-left:10px; color:#fff; font-weight:100;}
+
+.fuwu{ overflow:hidden;}
+.fuwu li{ width:280px; float:left; margin-right:40px; margin-left:20px;}
+.fuwu li .fuwuPic{ text-align:center;}
+.fuwu li b{ text-align:center; display:block; font-size:16px; color:#444; font-weight:100; margin-bottom:10px;}
+.fuwu li p{ color:#666666; line-height:22px;}
+.tjtc{ width:853px; height:317px; border-top:1px solid #6cb247; border-bottom:1px solid #cccccc;border-right:1px solid #cccccc;}
+.smlist{ background:url(/skcms/images/images2014/sm0214.gif) no-repeat 0 4px; margin-top:10px;}
+.smlist li{ line-height:30px; padding-left:30px;}
+.tianjiantc td{ padding-left:26px;}
+.tjbg td{ border-bottom:1px solid #dadada;}
