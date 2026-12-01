@@ -1048,3 +1048,27 @@ body{ background:#fff;}
   .kehu_list li{ width:33.33% !important; }
   .home_Phone .p_r{ text-align:center; }
 }
+
+/* ===== 首页新闻公告卡片 ===== */
+#news{ width:258px; height:185px; padding:0 14px 8px; background:#fff; border:1px solid #e4edf9;
+  border-radius:12px; box-shadow:0 8px 22px rgba(20,50,110,.06); box-sizing:border-box; overflow:hidden; }
+#news .f_n_title_tab{ position:relative; height:44px; display:flex; align-items:center;
+  border-bottom:1px solid #eaf1fa; margin:0; }
+#news .f_n_title_tab h1{ margin:0 !important; padding:0 !important; font-size:16px !important; font-weight:800;
+  line-height:1; color:#123a6e; letter-spacing:.5px; display:flex; align-items:center; }
+#news .f_n_title_tab h1::before{ content:""; width:3px; height:15px; margin-right:8px; border-radius:2px;
+  background:linear-gradient(180deg,#2f86e6,#1b5cab); display:inline-block; }
+#news .f_n_title_tab h1 a{ color:#123a6e !important; text-decoration:none; }
+#news .news-more{ position:absolute; right:0; top:50%; transform:translateY(-50%); font-size:12px;
+  color:#2b6cc4; text-decoration:none; }
+#news .news_list_box{ list-style:none; margin:0; padding:0; counter-reset:nn; }
+#news .news_list_box li{ width:auto !important; height:26px; line-height:26px; padding:0 0 0 24px !important;
+  background:none !important; border:0; position:relative; overflow:hidden; }
+#news .news_list_box li::before{ counter-increment:nn; content:counter(nn,decimal-leading-zero);
+  position:absolute; left:0; top:6px; width:18px; height:15px; line-height:15px; text-align:center;
+  font-size:10px; font-weight:700; color:#2b6cc4; background:#edf5ff; border-radius:4px; }
+#news .news_list_box li a{ display:block; font-size:13px; color:#33445c !important; white-space:nowrap;
+  overflow:hidden; text-overflow:ellipsis; padding-right:4px; text-decoration:none; }
+#news .news_list_box li:hover{ background:#f6faff; border-radius:5px; }
+#news .news_list_box li:hover a{ color:#1b5cab !important; }
+@media (max-width:991px){ #news{ width:100%; height:auto; } }
